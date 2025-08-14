@@ -6,6 +6,11 @@ int main()
     int arr[max],n,i,search,pos;
     printf("\n enter a N :- ");
     scanf("%d",&n);
+    for(i=0; i<n; i++)
+    {
+        printf("enter arr[%d] element of array :- ",i);
+        scanf("%d",&arr[i]);
+    }
     printf("\n enter a search element, what you want to search in array :- ");
     scanf("%d",&search);
 
